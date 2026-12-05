@@ -70,7 +70,7 @@ and this project adheres to <a href="https://semver.org/spec/v2.0.0.html">Semant
 and <a href="https://tom.preston-werner.com/2022/05/23/major-version-numbers-are-not-sacred.html">yes</a>, platform and engine support are part of the <a href="https://github.com/semver/semver/issues/716#issuecomment-869336139">public API</a>.<br>
 Please file a bug if you notice a violation of semantic versioning.</p>
 
-<h2 id="unreleased"><a href="https://github.com/galtzo-floss/month-serializer/compare/v1.0.4...HEAD">Unreleased</a></h2>
+<h2 id="unreleased"><a href="https://github.com/galtzo-floss/month-serializer/compare/v1.0.5...HEAD">Unreleased</a></h2>
 
 <h3 id="added">Added</h3>
 
@@ -84,6 +84,65 @@ Please file a bug if you notice a violation of semantic versioning.</p>
 
 <h3 id="security">Security</h3>
 
+<h2 id="105---2026-12-05">
+<a href="https://github.com/galtzo-floss/month-serializer/compare/v1.0.4...v1.0.5">1.0.5</a> - 2026-12-05</h2>
+
+<ul>
+  <li>TAG: <a href="https://github.com/galtzo-floss/month-serializer/releases/tag/v1.0.5">v1.0.5</a>
+</li>
+  <li>COVERAGE: 90.00% – 36/40 lines in 2 files</li>
+  <li>BRANCH COVERAGE: 60.00% – 6/10 branches in 2 files</li>
+  <li>36.36% documented</li>
+</ul>
+
+<h3 id="changed-1">Changed</h3>
+
+<ul>
+  <li>[kc] kettle-jem/template: updated 63 project files since the last release:
+    <ul>
+      <li>code and tests (2)</li>
+      <li>configuration (1)</li>
+      <li>dependencies (25)</li>
+      <li>documentation (3)</li>
+      <li>other (9)</li>
+      <li>workflows (23)</li>
+    </ul>
+  </li>
+  <li>kettle-jem-template-20261203-002 - Updated <code>CODE_OF_CONDUCT.md</code> and README<br>
+badges from Contributor Covenant 2.1 to Contributor Covenant 3.0.</li>
+  <li>kettle-jem-template-20261203-004 - Development Gemfiles now pass<br>
+<code>relative_paths: true</code> to <code>nomono</code> (<code>&gt;= 1.1.20</code>) so sibling <code>Gemfile.lock</code><br>
+PATH remotes stay relative and checkout-independent.</li>
+  <li>kettle-jem-template-20261203-006 - Trimmed generated <code>AGENTS.md</code> to ~4k<br>
+characters by removing duplicate sections, a hardcoded local path, and<br>
+IDE-specific tool names.</li>
+  <li>
+    <p>kettle-jem-template-20261203-007 - Split non-Linux CI lanes (macOS and<br>
+Windows) out of <code>.github/workflows/current.yml</code> into <code>.github/workflows/platforms.yml</code><br>
+(with <code>fail-fast: false</code> and <code>Jitujoshi71/soft-fail</code>) so macOS runner starvation does not turn the Current MRI badge red.</p>
+  </li>
+  <li>
+    <p>kettle-jem-template-20261204-001 - Documented the <code>autoload</code> library-loading<br>
+convention and the <code>kettle-jem</code>-managed <code>version.rb</code> <code>require_relative</code> exception in <code>AGENTS.md</code>.</p>
+  </li>
+  <li>kettle-jem-template-20261204-002 - Gated the <code>AGENTS.md</code> <code>autoload</code> loading<br>
+guidance on Ruby <code>&gt;= 3.2</code> (and single-threaded CLIs), recommending eager <code>require_relative</code> (<code>require</code> on <code>&lt; 1.9.2</code>) for multi-threaded <code>&lt; 3.2</code> or TruffleRuby libraries.</li>
+</ul>
+
+<h3 id="removed-1">Removed</h3>
+
+<ul>
+  <li>kettle-jem-template-20261203-005 - Removed retired Tidelift funding links<br>
+and badges; <code>SECURITY.md</code> now directs vulnerability reports to GitHub Private<br>
+Vulnerability Reporting.</li>
+</ul>
+
+<h3 id="fixed-1">Fixed</h3>
+
+<ul>
+  <li>kettle-jem-template-20261204-003 - Replaced safe navigation (<code>spec&amp;.version</code>) in <code>gemfiles/modular/style_local.gemfile</code> with Ruby 2.0-compatible guard clauses so RuboCop-LTS no longer reports <code>Lint/Syntax</code> errors on projects targeting Ruby &lt; 2.3.</li>
+</ul>
+
 <h2 id="104---2026-11-15">
 <a href="https://github.com/galtzo-floss/month-serializer/compare/v1.0.3...v1.0.4">1.0.4</a> - 2026-11-15</h2>
 
@@ -95,7 +154,7 @@ Please file a bug if you notice a violation of semantic versioning.</p>
   <li>36.36% documented</li>
 </ul>
 
-<h3 id="changed-1">Changed</h3>
+<h3 id="changed-2">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/prepare: updated 25 project files:
@@ -126,7 +185,7 @@ Please file a bug if you notice a violation of semantic versioning.</p>
   <li>36.36% documented</li>
 </ul>
 
-<h3 id="changed-2">Changed</h3>
+<h3 id="changed-3">Changed</h3>
 
 <ul>
   <li>[kc] kettle-jem/prepare: updated 25 project files:
@@ -178,7 +237,7 @@ before generated docs are refreshed.</li>
 RSpec helpers provided by <code>kettle-test</code>.</li>
 </ul>
 
-<h3 id="changed-3">Changed</h3>
+<h3 id="changed-4">Changed</h3>
 
 <ul>
   <li>kettle-jem-template-20260716-002 - Gemspecs now ship fewer repository-only<br>
@@ -195,7 +254,7 @@ installing the main Gemfile bundle.</li>
 use ClickGems instead of BestGems.</li>
 </ul>
 
-<h3 id="fixed-1">Fixed</h3>
+<h3 id="fixed-2">Fixed</h3>
 
 <ul>
   <li>kettle-jem-template-20260720-003 - StructuredMerge Git diff driver config now<br>
