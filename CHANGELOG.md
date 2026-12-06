@@ -22,10 +22,6 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
-- [kc] kettle-jem/template: updated 21 project files since the last release:
-  - code and tests (1)
-  - workflows (20)
-
 ### Deprecated
 
 ### Removed
@@ -33,6 +29,19 @@ Please file a bug if you notice a violation of semantic versioning.
 ### Fixed
 
 ### Security
+
+## [1.0.6] - 2026-12-05
+
+- TAG: [v1.0.6][1.0.6t]
+- COVERAGE: 90.00% -- 36/40 lines in 2 files
+- BRANCH COVERAGE: 60.00% -- 6/10 branches in 2 files
+- 36.36% documented
+
+### Changed
+
+- [kc] kettle-jem/template: updated 21 project files since the last release:
+  - code and tests (1)
+  - workflows (20)
 
 ## [1.0.5] - 2026-12-05
 
@@ -201,7 +210,9 @@ Please file a bug if you notice a violation of semantic versioning.
 
 - Restore the source version sequence after RubyGems 1.0.1 was published without a matching source version or tag.
 
-[Unreleased]: https://github.com/galtzo-floss/month-serializer/compare/v1.0.5...HEAD
+[Unreleased]: https://github.com/galtzo-floss/month-serializer/compare/v1.0.6...HEAD
+[1.0.6]: https://github.com/galtzo-floss/month-serializer/compare/v1.0.5...v1.0.6
+[1.0.6t]: https://github.com/galtzo-floss/month-serializer/releases/tag/v1.0.6
 [1.0.5]: https://github.com/galtzo-floss/month-serializer/compare/v1.0.4...v1.0.5
 [1.0.5t]: https://github.com/galtzo-floss/month-serializer/releases/tag/v1.0.5
 [1.0.4]: https://github.com/galtzo-floss/month-serializer/compare/v1.0.3...v1.0.4
